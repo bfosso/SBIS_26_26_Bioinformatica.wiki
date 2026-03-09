@@ -1,1 +1,1 @@
-Welcome to the SBIS_26_26_Bioinformatica wiki!
+Questo repository contiene il materiale per le esercitazione dell'insegnamento in **Bioinformatica** per il corso di Laurea Magistrale in _**Scienze Biosanitarie**_.
