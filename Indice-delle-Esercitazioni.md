@@ -2,7 +2,8 @@
 
 ## Programma
 #### Banche dati: definizioni generali e sistemi di retrieval
-- [ ] [Sistemi di retrieval](Banche_dati/retrieval.md)
+- [ ] [Sistemi di retrieval]()
+- [ ] [Genome Browser]()
 
 #### Allineamento tra sequenze
 - [ ] [Allineamento](Allineamento_tra_sequenze/allineamento.md)
