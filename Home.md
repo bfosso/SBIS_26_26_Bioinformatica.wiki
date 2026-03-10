@@ -1,3 +1,4 @@
+# ESERCITAZIONI PRATICHE DEL CORSO DI BIOINFORMATICA
 Questo repository contiene il materiale per le esercitazione dell'insegnamento in **Bioinformatica** per il corso di Laurea Magistrale in _**Scienze Biosanitarie**_.
 
 
