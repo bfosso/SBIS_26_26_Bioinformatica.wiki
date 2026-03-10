@@ -7,7 +7,7 @@ Questo repository contiene il materiale per le esercitazione dell'insegnamento i
 ## Programma
 #### Banche dati: definizioni generali e sistemi di retrieval
 - [ ] [1. Sistemi di Interrogazione delle banche dati](https://github.com/bfosso/SBIS_26_26_Bioinformatica/wiki/1.-Sistemi-di-Interrogazione-delle-banche-dati)
-- [ ] [2. Genome Browser]()
+- [ ] [2. Genome Browser](https://github.com/bfosso/SBIS_26_26_Bioinformatica/wiki/2.-Genome-Browser)
 
 #### Allineamento tra sequenze
 - [ ] [3. Allineamento]()
