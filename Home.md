@@ -8,7 +8,7 @@ Questo repository contiene il materiale per le esercitazione dell'insegnamento i
 - [ ] [2. Genome Browser](https://github.com/bfosso/SBIS_26_26_Bioinformatica/wiki/2.-Genome-Browser)
 
 #### Allineamento tra sequenze
-- [ ] [3. Allineamento]()
+- [ ] [3. Allineamento](https://github.com/bfosso/SBIS_26_26_Bioinformatica/wiki/3.-allineamento.md)
 - [ ] [4. Utilizzo di BLAST e BLAT per l'analisi genomica]()
 
 
