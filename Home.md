@@ -11,6 +11,6 @@ Questo repository contiene il materiale per le esercitazione dell'insegnamento i
 - [X] [3. Allineamento](https://github.com/bfosso/SBIS_26_26_Bioinformatica/wiki/3.-allineamento)
 
 ### Assemblaggio di un genoma procariotico
-- [ ] [4. Assemblaggio di un genoma con Short e Long reads](https://github.com/bfosso/SBIS_26_26_Bioinformatica/wiki/4.-assembly)
+- [X] [4. Assemblaggio di un genoma con Short e Long reads](https://github.com/bfosso/SBIS_26_26_Bioinformatica/wiki/4.-assembly)
 
 
